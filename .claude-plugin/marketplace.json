@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Plugins voor de cursus Je Slimste Collega: Claude voor Fotografen van De Online Productfabriek.",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "plugins": [
     {
       "name": "opf-adviseurs",
       "source": "./plugins/opf-adviseurs",
       "description": "Adviseurs die naast je staan en meedenken op basis van wat er in Over Mij staat. Nu: Jouw Sparringpartner.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }
