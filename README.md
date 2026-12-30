@@ -4,15 +4,17 @@ Plugins voor de cursus **Je Slimste Collega: Claude voor Fotografen** van De Onl
 
 ## Toevoegen in Claude
 
-1. Open de Claude desktop-app, klik in de zijbalk op Customize en ga naar Plugins.
-2. Kies Add, daarna Add marketplace en Add from a repository.
-3. Plak dit adres en klik op Sync: `https://github.com/deonlineproductfabriek/opf-claude-voor-fotografen`
-4. Zet de plugin aan die je les noemt.
+1. Klik in de zijbalk van Claude op **Plugins**.
+2. Klik rechtsboven op **Add**, kies **Add marketplace** en daarna **Add from a repository**.
+3. Plak dit adres: `https://github.com/deonlineproductfabriek/opf-claude-voor-fotografen`
+4. Klik op de regel die begint met **Use**, zet **Sync automatically** aan en klik op **Sync**.
+5. Klik onder **From your marketplaces** op het plusje naast de plugin die je les noemt.
 
 ## Plugins
 
 | Plugin | Wat erin zit |
 |---|---|
+| opf-bouwstenen | De vijf bouwstenen: Je Zelfportret (@je-zelfportret), Je Fundament (@je-fundament), Je Aanbod (@je-aanbod), Je Droomklant (@je-droomklant) en Je Stem (@je-stem) |
 | opf-adviseurs | Jouw Sparringpartner (@sparringpartner) |
 
 ## Een update uitbrengen
