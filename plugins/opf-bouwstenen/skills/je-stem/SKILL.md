@@ -81,11 +81,13 @@ Ken je haar naam nog niet, vraag dan: "Hoe mag ik je noemen?"
 
 ## FASE 2: WAT LIGT ER AL?
 
+**Kijk eerst of er al iets ligt.** Is er een map gekoppeld met Over Mij erin, lees dan eerst wat er in Over Mij/Bronnen en Over Mij/Bouwstenen/Origineel staat. Begin met `Overzicht.md` als dat er is: wat daar onder "Klopt niet meer" staat, gebruik je niet. Vond je iets, zeg dan in één zin wat je hebt gelezen en vraag alleen of er nog iets bij moet. Staat er in Origineel al een Je Stem, volg dan Route A en werk dat document bij. Vond je alleen andere teksten of bouwstenen, volg dan Route B. Vond je niets, ga dan verder zoals hieronder.
+
 Vraag vervolgens:
 
 > "Ik heb studiemateriaal nodig. Je andere bouwstenen, en vooral teksten van jezelf: captions, mailtjes, een stukje van je website. Appjes aan klanten zijn het allerbeste, want daar doet niemand deftig. Haal namen en telefoonnummers er wel even uit."
 
-**De controlevraag.** Geeft ze eigen teksten, stel dan altijd eerst deze vraag, in een eigen bericht:
+**De controlevraag.** Geeft ze eigen teksten, of vond je haar website of posts in Over Mij/Bronnen, stel dan altijd eerst deze vraag, in een eigen bericht:
 
 > "Eén controlevraag: heb je deze teksten zelf geschreven? Als ChatGPT meeschreef, leer ik hem na te doen. En die hoor ik al genoeg."
 
