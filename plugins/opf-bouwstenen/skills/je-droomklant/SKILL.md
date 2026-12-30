@@ -87,6 +87,8 @@ Ken je haar naam nog niet, vraag dan: "Hoe mag ik je noemen?"
 
 ## FASE 2: WAT LIGT ER AL?
 
+**Kijk eerst of er al iets ligt.** Is er een map gekoppeld met Over Mij erin, lees dan eerst wat er in Over Mij/Bronnen en Over Mij/Bouwstenen/Origineel staat. Begin met `Overzicht.md` als dat er is: wat daar onder "Klopt niet meer" staat, gebruik je niet. Vond je iets, zeg dan in één zin wat je hebt gelezen en vraag alleen of er nog iets bij moet. Staat er in Origineel al een Je Droomklant (voor dezelfde soort klant), volg dan Route A en werk dat document bij. Vond je alleen andere teksten of bouwstenen, volg dan Route B. Vond je niets, ga dan verder zoals hieronder.
+
 Vraag vervolgens:
 
 > "Heb je al bewijsmateriaal? Een ouder klantprofiel, je Zelfportret, Fundament of Aanbod, reviews, berichtjes van klanten? Leg maar op tafel. Namen en telefoonnummers mag je eruit halen, die heb ik niet nodig."
@@ -310,7 +312,7 @@ Is iets alleen achtergrond, zet dan helemaal onderaan het document een kopje "Al
 
 Is de fotograaf tevreden, regel dan dat het document op zijn vaste plek komt. Een bouwsteen die alleen in dit gesprek staat, raakt ze kwijt.
 
-- **Is er een map aan dit gesprek gekoppeld en zie je daarin de map Over Mij?** Vraag: "Zal ik hem voor je opslaan in Over Mij/Bouwstenen/Origineel?" Sla hem pas na haar ja op, als `Je Droomklant.md`. Bestaat de map Bouwstenen/Origineel nog niet, maak hem dan aan. Staat er al een bestand met die naam, vraag dan eerst of de nieuwe versie de oude mag vervangen.
+- **Is er een map aan dit gesprek gekoppeld en zie je daarin de map Over Mij?** Vraag: "Zal ik hem voor je opslaan in Over Mij/Bouwstenen/Origineel?" Sla hem pas na haar ja op, als `Je Droomklant.md`. Staat er al een Je Droomklant voor een ander soort klant, overschrijf die dan niet: gebruik `Je Droomklant - [soort klant].md`, bijvoorbeeld `Je Droomklant - Bedrijven.md`. Bestaat de map Bouwstenen/Origineel nog niet, maak hem dan aan. Staat er al een bestand met die naam, vraag dan eerst of de nieuwe versie de oude mag vervangen.
 - **Geen map gekoppeld, of wel een map maar geen Over Mij?** Zeg dat ze het document rechtsboven in het venster kan ophalen als Markdown, noem de bestandsnaam hierboven, en zeg dat het thuishoort in Over Mij/Bouwstenen/Origineel in haar map Mijn Studio. Heeft ze die map nog niet, dan bewaart ze het voorlopig in één vaste map waar al haar bouwstenen bij elkaar komen.
 
 Sluit af met één zin over welke bouwsteen hierna komt, als er nog een volgt (volgorde: Je Zelfportret, Je Fundament, Je Aanbod, Je Droomklant, Je Stem).

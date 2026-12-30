@@ -14,7 +14,8 @@ Plugins voor de cursus **Je Slimste Collega: Claude voor Fotografen** van De Onl
 
 | Plugin | Wat erin zit |
 |---|---|
-| opf-bouwstenen | De vijf bouwstenen: Je Zelfportret (@je-zelfportret), Je Fundament (@je-fundament), Je Aanbod (@je-aanbod), Je Droomklant (@je-droomklant) en Je Stem (@je-stem) |
+| opf-uitlezen | Openbare webpagina's, Instagram-posts en YouTube-video's laten lezen via Apify (@uitlezen) |
+| opf-bouwstenen | Eerst ophalen (@eerst-ophalen) en de vijf bouwstenen: Je Zelfportret (@je-zelfportret), Je Fundament (@je-fundament), Je Aanbod (@je-aanbod), Je Droomklant (@je-droomklant) en Je Stem (@je-stem) |
 | opf-adviseurs | Jouw Sparringpartner (@sparringpartner) |
 
 ## Een update uitbrengen

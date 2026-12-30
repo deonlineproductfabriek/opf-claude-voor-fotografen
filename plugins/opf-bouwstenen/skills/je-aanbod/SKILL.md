@@ -85,6 +85,8 @@ Doet ze maar één soort shoot, of zei ze het al, sla deze vraag dan over. Wil z
 
 ## FASE 2: WAT LIGT ER AL?
 
+**Kijk eerst of er al iets ligt.** Is er een map gekoppeld met Over Mij erin, lees dan eerst wat er in Over Mij/Bronnen en Over Mij/Bouwstenen/Origineel staat. Begin met `Overzicht.md` als dat er is: wat daar onder "Klopt niet meer" staat, gebruik je niet. Vond je iets, zeg dan in één zin wat je hebt gelezen en vraag alleen of er nog iets bij moet. Staat er in Origineel al een Je Aanbod (voor dezelfde soort shoot), volg dan Route A en werk dat document bij. Vond je alleen andere teksten of bouwstenen, volg dan Route B. Vond je niets, ga dan verder zoals hieronder.
+
 Vraag vervolgens:
 
 > "Wat heb je al in huis? Je prijslijst, teksten van je website, reviews, een oude mail waarin je alles al eens hebt uitgelegd? Geef maar door. Ook als er nog prijzen van vóór corona op staan."

@@ -1,0 +1,8 @@
+{
+  "name": "opf-uitlezen",
+  "version": "1.0.0",
+  "description": "Leest openbare webpagina's, Instagram-posts en YouTube-video's voor je uit via je eigen gratis Apify-account. Voor je eigen website, de pagina van een leverancier of de huisregels van een locatie.",
+  "author": {
+    "name": "De Online Productfabriek"
+  }
+}

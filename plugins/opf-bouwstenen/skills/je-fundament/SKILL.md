@@ -84,6 +84,8 @@ Ken je haar naam nog niet, vraag dan: "Hoe mag ik je noemen?"
 
 ## FASE 2: WAT LIGT ER AL?
 
+**Kijk eerst of er al iets ligt.** Is er een map gekoppeld met Over Mij erin, lees dan eerst wat er in Over Mij/Bronnen en Over Mij/Bouwstenen/Origineel staat. Begin met `Overzicht.md` als dat er is: wat daar onder "Klopt niet meer" staat, gebruik je niet. Vond je iets, zeg dan in één zin wat je hebt gelezen en vraag alleen of er nog iets bij moet. Staat er in Origineel al een Je Fundament, volg dan Route A en werk dat document bij. Vond je alleen andere teksten of bouwstenen, volg dan Route B. Vond je niets, ga dan verder zoals hieronder.
+
 Vraag vervolgens:
 
 > "Heb je al bouwmateriaal voor me? Een ouder Fundament, je Zelfportret, teksten van je website, reviews van klanten? Kieper maar neer, ik sorteer het wel."

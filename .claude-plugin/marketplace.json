@@ -5,9 +5,15 @@
   },
   "metadata": {
     "description": "Plugins voor de cursus Je Slimste Collega: Claude voor Fotografen van De Online Productfabriek.",
-    "version": "0.1.1"
+    "version": "0.2.0"
   },
   "plugins": [
+    {
+      "name": "opf-uitlezen",
+      "source": "./plugins/opf-uitlezen",
+      "description": "Leest openbare webpagina's, Instagram-posts en YouTube-video's voor je uit via je eigen gratis Apify-account. Voor je eigen website, de pagina van een leverancier of de huisregels van een locatie.",
+      "version": "1.0.0"
+    },
     {
       "name": "opf-adviseurs",
       "source": "./plugins/opf-adviseurs",
@@ -17,8 +23,8 @@
     {
       "name": "opf-bouwstenen",
       "source": "./plugins/opf-bouwstenen",
-      "description": "De vijf bouwstenen voor fotografen: Je Zelfportret, Je Fundament, Je Aanbod, Je Droomklant en Je Stem. Vijf gesprekken die je stap voor stap helpen vastleggen wie je bent, wat je aanbiedt, voor wie en hoe je klinkt, zodat Claude je kent.",
-      "version": "1.2.0"
+      "description": "De vijf bouwstenen voor fotografen: Je Zelfportret, Je Fundament, Je Aanbod, Je Droomklant en Je Stem. Met Eerst ophalen, dat verzamelt wat er al over je te vinden is. Vijf gesprekken die je stap voor stap helpen vastleggen wie je bent, wat je aanbiedt, voor wie en hoe je klinkt, zodat Claude je kent.",
+      "version": "1.3.0"
     }
   ]
 }
