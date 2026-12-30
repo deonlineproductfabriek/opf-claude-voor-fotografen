@@ -12,7 +12,7 @@
       "name": "opf-adviseurs",
       "source": "./plugins/opf-adviseurs",
       "description": "Adviseurs die naast je staan en meedenken op basis van wat er in Over Mij staat. Nu: Jouw Sparringpartner.",
-      "version": "0.1.1"
+      "version": "0.2.0"
     },
     {
       "name": "opf-bouwstenen",
