@@ -17,6 +17,7 @@ Plugins voor de cursus **Je Slimste Collega: Claude voor Fotografen** van De Onl
 | opf-uitlezen | Openbare webpagina's, Instagram-posts en YouTube-video's laten lezen via Apify (@uitlezen) |
 | opf-bouwstenen | Eerst ophalen (@eerst-ophalen) en de vijf bouwstenen: Je Zelfportret (@je-zelfportret), Je Fundament (@je-fundament), Je Aanbod (@je-aanbod), Je Droomklant (@je-droomklant) en Je Stem (@je-stem) |
 | opf-adviseurs | Jouw Sparringpartner (@sparringpartner) |
+| opf-jaaralbum-cursisten | Het Jaaralbum: je jaar in een bladerbaar album en je Jaarplan (@jaaralbum) |
 
 ## Een update uitbrengen
 
