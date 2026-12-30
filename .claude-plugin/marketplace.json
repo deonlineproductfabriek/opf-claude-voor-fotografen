@@ -13,6 +13,12 @@
       "source": "./plugins/opf-adviseurs",
       "description": "Adviseurs die naast je staan en meedenken op basis van wat er in Over Mij staat. Nu: Jouw Sparringpartner.",
       "version": "0.1.1"
+    },
+    {
+      "name": "opf-bouwstenen",
+      "source": "./plugins/opf-bouwstenen",
+      "description": "De vijf bouwstenen voor fotografen: Je Zelfportret, Je Fundament, Je Aanbod, Je Droomklant en Je Stem. Vijf gesprekken die je stap voor stap helpen vastleggen wie je bent, wat je aanbiedt, voor wie en hoe je klinkt, zodat Claude je kent.",
+      "version": "1.2.0"
     }
   ]
 }
